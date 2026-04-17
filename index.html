@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+    <link rel="icon" type="image/x-icon" href="favicon.jpg">
+    <title>my weather</title>
+</head>
+<body>
+    <main class="main-container">
+        <header class="search-container">
+        <input  class="city-input" placeholder="weather for..." spellcheck="false">
+        <button class="search-btn">
+            <span class="material-symbols-outlined">search</span>
+        </button>
+        </header>
+
+        <section class="weather-info">
+            <div class="loc-date">
+                <div class="loc">
+                    <span class="material-symbols-outlined">
+                        location_on
+                    </span>
+                    <h4 class="city-txt">marrakech</h4>
+                </div>
+                <h5 class="date-txt">sun,04 Apr</h5>
+            </div>
+
+            <div class="weather-forecast-container">
+                <img src="assets/weather/clear.svg" alt="" class="forecast-img">
+                <div class="forecast-temp">
+                    <h2 class="temp-txt">14°C</h2>
+                    <h3 class="weather-txt">clouds</h3>
+                </div>
+                <div class="weather-supp">
+                    <div>
+                        <span class="material-symbols-outlined">water_drop</span>
+                        <h5>humidity</h5>
+                        <h5 class="humidity-txt">55%</h5>
+                    </div>
+                    <div>
+                        <span class="material-symbols-outlined">air</span>
+                        <h5>wind speed</h5>
+                        <h5 class="speed-txt">11 km/h</h5>
+                    </div>
+                </div> 
+
+            </div>
+
+            <div class="all-days-forecast">
+                
+            </div>
+        </section>
+
+        <section class="messages">
+            <div class="message-search">
+                <h4 class="mess">search city</h4>
+                <img src="assets/message/search-city.png" alt="" class="message-img">
+            </div>
+
+            <div class="message-error">
+                <h4 class="mess">city not found</h4>
+                <img src="assets/message/not-found.png" alt="" class="message-img">
+            </div>
+        </section>
+    </main>
+     <script src="script.js"></script>
+</body>
+</html>
